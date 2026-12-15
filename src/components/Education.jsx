@@ -2,9 +2,9 @@ import React from 'react';
 
 export default function Education() {
     return (
-        <section id="education" className="space-y-8 scroll-mt-28">
+        <section id="education" className="space-y-8 scroll-mt-28 text-center md:text-left">
             <div className="space-y-2">
-                <div className="flex items-center gap-2 text-cyan-400 text-sm font-bold tracking-widest uppercase">
+                <div className="flex items-center justify-center md:justify-start gap-2 text-cyan-400 text-sm font-bold tracking-widest uppercase">
                     Formação Acadêmica
                 </div>
                 <h2 className="text-4xl font-bold text-white">Minha Jornada de Estudos</h2>

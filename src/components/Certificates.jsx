@@ -24,15 +24,15 @@ export default function Certificates() {
     };
 
     return (
-        <section id="certificates" className="space-y-8 scroll-mt-28">
+        <section id="certificates" className="space-y-8 scroll-mt-28 text-center md:text-left">
             <div className="space-y-2">
-                <div className="flex items-center gap-2 text-cyan-400 text-sm font-bold tracking-widest uppercase">
+                <div className="flex items-center justify-center md:justify-start gap-2 text-cyan-400 text-sm font-bold tracking-widest uppercase">
                     Reconhecimentos
                 </div>
                 <h2 className="text-4xl font-bold text-white">Certificados & WorldSkills</h2>
             </div>
 
-            <div className="bg-gradient-to-br from-slate-900 via-slate-900 to-cyan-950/40 border border-cyan-500/40 p-8 rounded-2xl flex flex-col sm:flex-row items-start sm:items-center gap-6 shadow-xl shadow-cyan-500/10 hover:shadow-cyan-500/20 transition-all duration-300 hover:scale-[1.02]">
+            <div className="bg-gradient-to-br from-slate-900 via-slate-900 to-cyan-950/40 border border-cyan-500/40 p-8 rounded-2xl flex flex-col sm:flex-row items-center gap-6 text-center sm:text-left shadow-xl shadow-cyan-500/10 hover:shadow-cyan-500/20 transition-all duration-300 hover:scale-[1.02]">
                 <div className="p-4 bg-cyan-500/10 text-cyan-400 rounded-2xl border border-cyan-500/30 shrink-0 animate-pulse">
                     <span className="text-4xl font-bold">WS</span>
                 </div>
@@ -45,7 +45,7 @@ export default function Certificates() {
                 </div>
             </div>
 
-            <div className="bg-gradient-to-br from-slate-900 via-slate-900 to-cyan-950/40 border border-cyan-500/40 p-8 rounded-2xl flex flex-col sm:flex-row items-start sm:items-center gap-6 shadow-xl shadow-cyan-500/10 hover:shadow-cyan-500/20 transition-all duration-300 hover:scale-[1.02]">
+            <div className="bg-gradient-to-br from-slate-900 via-slate-900 to-cyan-950/40 border border-cyan-500/40 p-8 rounded-2xl flex flex-col sm:flex-row items-center gap-6 text-center sm:text-left shadow-xl shadow-cyan-500/10 hover:shadow-cyan-500/20 transition-all duration-300 hover:scale-[1.02]">
                 <div className="p-4 bg-cyan-500/10 text-cyan-400 rounded-2xl border border-cyan-500/30 shrink-0">
                     <span className="text-2xl font-bold">OLISP</span>
                 </div>
@@ -58,7 +58,7 @@ export default function Certificates() {
                 </div>
             </div>
 
-            <div className="flex items-center justify-end gap-3 text-sm text-slate-400">
+            <div className="flex items-center justify-center md:justify-end gap-3 text-sm text-slate-400">
                 <span aria-live="polite">{activeIndex + 1} / {certificatesData.length}</span>
                 <button
                     type="button"
@@ -101,7 +101,7 @@ export default function Certificates() {
                             }}
                         >
                             <div className="group bg-slate-900/85 backdrop-blur-sm border border-slate-800/80 p-5 rounded-2xl shadow-xl shadow-cyan-500/5 hover:border-cyan-500/40 hover:shadow-lg hover:shadow-cyan-500/10 transition-all duration-300">
-                                <div className="flex items-start gap-4">
+                                <div className="flex flex-col items-center text-center sm:flex-row sm:items-start sm:text-left gap-4">
                                     <span className="text-3xl text-cyan-400 shrink-0 mt-1">✓</span>
 
                                     <div className="min-w-0 flex-1">
@@ -114,7 +114,7 @@ export default function Certificates() {
                                     </div>
                                 </div>
 
-                                <div className="mt-8">
+                                <div className="mt-8 text-center sm:text-left">
                                     {cert.files?.length ? (
                                         <a
                                             href={encodeURI(`/certificates/${cert.files[0].path}`)}

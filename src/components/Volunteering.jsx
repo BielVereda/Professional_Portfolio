@@ -2,9 +2,9 @@ import React from 'react';
 
 export default function Volunteering() {
     return (
-        <section id="volunteering" className="space-y-8 scroll-mt-28">
+        <section id="volunteering" className="space-y-8 scroll-mt-28 text-center md:text-left">
             <div className="space-y-2">
-                <div className="flex items-center gap-2 text-cyan-400 text-sm font-bold tracking-widest uppercase">
+                <div className="flex items-center justify-center md:justify-start gap-2 text-cyan-400 text-sm font-bold tracking-widest uppercase">
                     Impacto Social
                 </div>
                 <h2 className="text-4xl font-bold text-white">Atuação Voluntária & Liderança</h2>
@@ -16,11 +16,11 @@ export default function Volunteering() {
                     <p className="text-xs text-cyan-400 mt-1 group-hover:text-cyan-300 transition-colors duration-300">Atividades Comunitárias e Sociais</p>
                 </div>
                 <ul className="space-y-3 text-sm text-slate-300 list-none">
-                    <li className="flex items-start gap-3 group hover:text-slate-200 transition-colors duration-300">
+                    <li className="flex flex-col items-center gap-1 text-center md:flex-row md:items-start md:gap-3 md:text-left group hover:text-slate-200 transition-colors duration-300">
                         <span className="text-cyan-400 mt-1 group-hover:scale-125 transition-transform duration-300">•</span>
                         <span>Aulas de violão e guitarra para crianças na igreja, às segundas-feiras, com planejamento didático e acompanhamento do aprendizado.</span>
                     </li>
-                    <li className="flex items-start gap-3 group hover:text-slate-200 transition-colors duration-300">
+                    <li className="flex flex-col items-center gap-1 text-center md:flex-row md:items-start md:gap-3 md:text-left group hover:text-slate-200 transition-colors duration-300">
                         <span className="text-cyan-400 mt-1 group-hover:scale-125 transition-transform duration-300">•</span>
                         <span>Participação na banda da igreja durante os cultos, tocando violão, guitarra e baixo, além de cantar.</span>
                     </li>

@@ -99,10 +99,10 @@ export default function Projects() {
     };
 
     return (
-        <section id="projects" className="space-y-8 scroll-mt-28">
-            <div className="flex flex-wrap items-end justify-between gap-4">
+        <section id="projects" className="space-y-8 scroll-mt-28 text-center md:text-left">
+            <div className="flex flex-col md:flex-row items-center md:items-end md:justify-between gap-4">
                 <div className="space-y-2">
-                <div className="flex items-center gap-2 text-cyan-400 text-sm font-bold tracking-widest uppercase">
+                <div className="flex items-center justify-center md:justify-start gap-2 text-cyan-400 text-sm font-bold tracking-widest uppercase">
                     Portfólio Prático
                 </div>
                     <h2 className="text-4xl font-bold text-white">Repositórios GitHub</h2>
@@ -155,7 +155,7 @@ export default function Projects() {
                         className="group snap-start bg-slate-900/80 backdrop-blur-sm border border-slate-800 p-6 rounded-2xl flex flex-col justify-between hover:border-cyan-500/40 hover:shadow-xl hover:shadow-cyan-500/10 transition-all duration-300"
                     >
                         <div>
-                            <div className="flex flex-wrap items-center gap-2 text-[10px] font-bold uppercase tracking-wider text-cyan-400">
+                            <div className="flex flex-wrap items-center justify-center md:justify-start gap-2 text-[10px] font-bold uppercase tracking-wider text-cyan-400">
                                 <span>{repo.fork ? 'Fork' : 'Repositório'}</span>
                                 {repo.language && <span className="text-slate-500">{repo.language}</span>}
                             </div>
@@ -163,7 +163,7 @@ export default function Projects() {
                             <p className="text-slate-400 text-sm mt-3 leading-relaxed group-hover:text-slate-300 transition-colors duration-300">
                                 {repo.description || 'Sem descrição cadastrada no GitHub.'}
                             </p>
-                            <div className="flex flex-wrap gap-2 mt-4">
+                            <div className="flex flex-wrap justify-center md:justify-start gap-2 mt-4">
                                 <span className="bg-slate-800/80 border border-slate-700 text-slate-300 text-[10px] font-medium px-2.5 py-1 rounded-full">
                                     {repo.stargazers_count} {repo.stargazers_count === 1 ? 'estrela' : 'estrelas'}
                                 </span>
@@ -173,7 +173,7 @@ export default function Projects() {
                             </div>
                         </div>
 
-                        <div className="flex gap-4 mt-6 pt-4 border-t border-slate-800/80 text-xs font-semibold">
+                        <div className="flex justify-center md:justify-start gap-4 mt-6 pt-4 border-t border-slate-800/80 text-xs font-semibold">
                             <a
                                 href={repo.html_url}
                                 target="_blank"

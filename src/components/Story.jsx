@@ -2,9 +2,9 @@ import React from 'react';
 
 export default function Story() {
     return (
-        <section id="story" className="scroll-mt-28">
+        <section id="story" className="scroll-mt-28 text-center md:text-left">
             <div className="space-y-2 mb-8">
-                <div className="flex items-center gap-2 text-cyan-400 text-sm font-bold tracking-widest uppercase">
+                <div className="flex items-center justify-center md:justify-start gap-2 text-cyan-400 text-sm font-bold tracking-widest uppercase">
                     Quem Eu Sou
                 </div>
                 <h2 className="text-4xl font-bold text-white">Minha Trajetória & Visão</h2>

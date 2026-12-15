@@ -8,7 +8,7 @@ import { gmailComposeUrl } from '../data/contactLinks';
 
 export default function Hero() {
     return (
-        <section id="home" className="flex flex-col items-start gap-8 pt-8 scroll-mt-28">
+        <section id="home" className="flex flex-col items-center md:items-start gap-8 pt-8 scroll-mt-28 text-center md:text-left">
             <div className="inline-flex items-center gap-2 bg-slate-900/80 backdrop-blur-sm border border-cyan-500/40 px-4 py-2 rounded-full text-sm font-medium text-cyan-400 shadow-lg shadow-cyan-500/20 hover:border-cyan-400/60 transition-all duration-300">
                 <span className="animate-gradient-text">Desenvolvedor Web & Especialista em Energias Renováveis</span>
             </div>
@@ -17,11 +17,11 @@ export default function Hero() {
                 Olá, eu sou o <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-500 animate-gradient-x">Gabriel Vereda</span>.
             </h1>
 
-            <p className="text-slate-400 text-lg sm:text-xl max-w-2xl leading-relaxed">
+            <p className="text-slate-400 text-lg sm:text-xl max-w-2xl mx-auto md:mx-0 leading-relaxed">
                 Estudante de <strong className="text-slate-200 hover:text-cyan-400 transition-colors duration-300">Engenharia da Computação (UNIVESP)</strong> e <strong className="text-slate-200 hover:text-cyan-400 transition-colors duration-300">Técnico em Desenvolvimento de Sistemas (SENAI Suíço-Brasileira)</strong>. Unindo tecnologia de software, energia sustentável e liderança comunitária.
             </p>
 
-            <div className="flex flex-wrap items-center gap-4 pt-6">
+            <div className="flex flex-wrap items-center justify-center md:justify-start gap-4 pt-6">
                 <a
                     href="https://www.linkedin.com/in/gabriel-vereda/"
                     target="_blank"

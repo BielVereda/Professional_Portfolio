@@ -42,42 +42,48 @@ const deployedProjects = [
         name: 'Igreja Batista Pedra Viva',
         category: 'Site institucional',
         description: 'Site institucional da Igreja Batista Pedra Viva, com informações e conteúdos da comunidade.',
-        url: 'https://ibpedraviva.vercel.app/'
+        url: 'https://ibpedraviva.vercel.app/',
+        repositoryUrl: 'https://github.com/BielVereda/IBPV_Website_For_Christ'
     },
     {
         id: 'up-up-down',
         name: 'Up, Up & Down!',
         category: 'Acervo de jogos',
         description: 'Acervo comunitário dedicado à preservação dos videogames clássicos.',
-        url: 'https://up-up-down.vercel.app/'
+        url: 'https://up-up-down.vercel.app/',
+        repositoryUrl: 'https://github.com/BielVereda/UpUpDown'
     },
     {
         id: 'resident-evil',
         name: 'Resident Evil Wiki',
         category: 'Wiki',
         description: 'Wiki com conteúdos e referências do universo Resident Evil.',
-        url: 'https://residentevil-webverse.vercel.app/'
+        url: 'https://residentevil-webverse.vercel.app/',
+        repositoryUrl: 'https://github.com/BielVereda/ResidentEvil_WebVerse'
     },
     {
         id: 'github-api',
         name: 'GitHub API',
         category: 'Aplicativo',
         description: 'Aplicativo para consultar e apresentar dados da API do GitHub.',
-        url: 'https://git-hub-api-vereda.vercel.app/'
+        url: 'https://git-hub-api-vereda.vercel.app/',
+        repositoryUrl: 'https://github.com/BielVereda/GitHub_API'
     },
     {
         id: 'rick-and-morty',
         name: 'Rick and Morty API',
         category: 'Aplicativo',
         description: 'Explore personagens e informações do universo Rick and Morty.',
-        url: 'https://rick-and-morty-api-vereda.vercel.app/'
+        url: 'https://rick-and-morty-api-vereda.vercel.app/',
+        repositoryUrl: 'https://github.com/BielVereda/Rick_and_Morty_API'
     },
     {
         id: 'observa-sampa',
         name: 'Observa Sampa',
         category: 'Portal de indicadores',
         description: 'Protótipo de portal com indicadores, notícias e parcerias da cidade de São Paulo.',
-        url: 'https://site-prefeitura.vercel.app/'
+        url: 'https://site-prefeitura.vercel.app/',
+        repositoryUrl: 'https://github.com/BielVereda/Site_Prefeitura'
     }
 ];
 
@@ -366,16 +372,28 @@ export default function Projects() {
                                 <p className="text-slate-400 text-sm mt-2 leading-relaxed">
                                     {project.description}
                                 </p>
-                                <a
-                                    href={project.url}
-                                    target="_blank"
-                                    rel="noreferrer"
-                                    aria-label={`Acessar ${project.name} em nova aba`}
-                                    className="mt-5 pt-4 border-t border-slate-800/80 w-full flex items-center justify-center md:justify-start gap-2 text-xs font-semibold text-slate-300 hover:text-cyan-400 transition-colors duration-300"
-                                >
-                                    Acessar site
-                                    <ExternalLink size={14} aria-hidden="true" />
-                                </a>
+                                <div className="mt-5 pt-4 border-t border-slate-800/80 w-full flex flex-wrap items-center justify-center md:justify-start gap-2">
+                                    <a
+                                        href={project.url}
+                                        target="_blank"
+                                        rel="noreferrer"
+                                        aria-label={`Acessar ${project.name} em nova aba`}
+                                        className="inline-flex items-center gap-2 rounded-lg border border-slate-700 px-3 py-2 text-xs font-semibold text-slate-300 hover:border-cyan-500/50 hover:text-cyan-400 transition-colors duration-300"
+                                    >
+                                        Acessar site
+                                        <ExternalLink size={14} aria-hidden="true" />
+                                    </a>
+                                    <a
+                                        href={project.repositoryUrl}
+                                        target="_blank"
+                                        rel="noreferrer"
+                                        aria-label={`Acessar repositório de ${project.name} no GitHub`}
+                                        className="inline-flex items-center gap-2 rounded-lg border border-slate-700 px-3 py-2 text-xs font-semibold text-slate-300 hover:border-cyan-500/50 hover:text-cyan-400 transition-colors duration-300"
+                                    >
+                                        Repositório
+                                        <img src={githubIcon} alt="" aria-hidden="true" className="h-4 w-4 brightness-0 invert" />
+                                    </a>
+                                </div>
                             </div>
                         </article>
                     ))}

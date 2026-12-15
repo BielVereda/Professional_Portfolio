@@ -31,9 +31,8 @@ export default function Resumes() {
                         Currículo focado em desenvolvimento web, React, JavaScript, Python e tecnologias de cloud computing com ênfase em desenvolvimento de aplicações modernas.
                     </p>
                     <a
-                        href="/cv-development.pdf"
-                        target="_blank"
-                        rel="noreferrer"
+                        href="/curriculum/cv-development.pdf"
+                        download="Curriculo-TI-Desenvolvimento-de-Software.pdf"
                         className="inline-flex items-center gap-2 bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-slate-950 font-bold px-6 py-3 rounded-xl transition-all duration-300 shadow-lg shadow-cyan-500/30 hover:shadow-cyan-500/50 hover:scale-105 text-sm"
                     >
                         <img src={downloadIcon} alt="Download" className="w-4 h-4 brightness-0" />
@@ -55,9 +54,8 @@ export default function Resumes() {
                         Currículo focado em sistemas fotovoltaicos, energias renováveis, dimensionamento de projetos, cloud computing com foco em segurança e cibersegurança aplicada.
                     </p>
                     <a
-                        href="/cv-photovoltaic.pdf"
-                        target="_blank"
-                        rel="noreferrer"
+                        href="/curriculum/cv-photovoltaic.pdf"
+                        download="Curriculo-Eletrica-Energias-Renovaveis.pdf"
                         className="inline-flex items-center gap-2 bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-slate-950 font-bold px-6 py-3 rounded-xl transition-all duration-300 shadow-lg shadow-cyan-500/30 hover:shadow-cyan-500/50 hover:scale-105 text-sm"
                     >
                         <img src={downloadIcon} alt="Download" className="w-4 h-4 brightness-0" />

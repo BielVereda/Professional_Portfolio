@@ -26,7 +26,7 @@ export default function Navbar({ activeSection, mobileOpen, setMobileOpen }) {
     return (
         <>
             {/* Navbar Lateral Direita Desktop */}
-            <nav className="fixed right-0 top-0 h-full w-16 lg:w-20 bg-slate-900/90 backdrop-blur-xl border-l border-slate-800 z-50 hidden lg:flex flex-col items-center justify-center pt-20 pb-16 gap-2 animate-fade-in">
+            <nav className="fixed right-0 top-0 h-full w-16 lg:w-20 bg-slate-900/90 backdrop-blur-xl border-l border-slate-800 z-50 hidden lg:flex flex-col items-center justify-between pt-20 pb-8 animate-fade-in">
                 {navItems.map((item) => {
                     const isActive = activeSection === item.id;
                     const iconSrc = iconMap[item.id];
@@ -34,7 +34,7 @@ export default function Navbar({ activeSection, mobileOpen, setMobileOpen }) {
                         <a
                             key={item.id}
                             href={`#${item.id}`}
-                            className={`relative group flex flex-col items-center gap-2 transition-all duration-300 ${isActive
+                            className={`relative group flex h-10 w-full shrink-0 items-center justify-center transition-all duration-300 ${isActive
                                     ? 'text-cyan-400 scale-110'
                                     : 'text-slate-400 hover:text-slate-200 hover:scale-110'
                                 }`}
@@ -50,7 +50,7 @@ export default function Navbar({ activeSection, mobileOpen, setMobileOpen }) {
                                     className="w-5 h-5 brightness-0 invert"
                                 />
                             </div>
-                            <span className="text-[10px] font-medium whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <span className="absolute left-1/2 top-full z-10 -translate-x-1/2 text-[10px] font-medium whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
                                 {item.label}
                             </span>
                         </a>

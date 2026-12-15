@@ -1,4 +1,5 @@
-import React from 'react';
+import React, { useEffect } from 'react';
+import { X } from 'lucide-react';
 import { navItems } from '../data/portfolioData';
 import homeIcon from '../assets/images/icons/home.png';
 import userIcon from '../assets/images/icons/user.png';
@@ -23,6 +24,23 @@ const iconMap = {
 };
 
 export default function Navbar({ activeSection, mobileOpen, setMobileOpen }) {
+    useEffect(() => {
+        if (!mobileOpen) return undefined;
+
+        const previousOverflow = document.body.style.overflow;
+        document.body.style.overflow = 'hidden';
+
+        const closeOnEscape = (event) => {
+            if (event.key === 'Escape') setMobileOpen(false);
+        };
+
+        document.addEventListener('keydown', closeOnEscape);
+        return () => {
+            document.body.style.overflow = previousOverflow;
+            document.removeEventListener('keydown', closeOnEscape);
+        };
+    }, [mobileOpen, setMobileOpen]);
+
     return (
         <>
             {/* Navbar Lateral Direita Desktop */}
@@ -60,7 +78,20 @@ export default function Navbar({ activeSection, mobileOpen, setMobileOpen }) {
 
             {/* Menu Mobile Drawer */}
             {mobileOpen && (
-                <div className="lg:hidden fixed inset-0 z-40 bg-slate-950/95 backdrop-blur-2xl flex flex-col justify-center items-center gap-6 text-lg font-medium animate-fade-in">
+                <div
+                    className="lg:hidden fixed inset-0 z-50 bg-slate-950/95 backdrop-blur-2xl flex flex-col justify-center items-center gap-6 text-lg font-medium animate-fade-in"
+                    role="dialog"
+                    aria-modal="true"
+                    aria-label="Menu de navegação"
+                >
+                    <button
+                        type="button"
+                        onClick={() => setMobileOpen(false)}
+                        aria-label="Fechar menu"
+                        className="absolute top-4 right-6 flex h-11 w-11 items-center justify-center rounded-full border border-slate-700 bg-slate-900/80 text-slate-300 transition-colors duration-300 hover:border-cyan-400 hover:text-cyan-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400"
+                    >
+                        <X size={24} aria-hidden="true" />
+                    </button>
                     {navItems.map((item, index) => (
                         <a
                             key={item.id}
